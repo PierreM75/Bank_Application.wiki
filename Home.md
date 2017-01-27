@@ -1,2 +1,2 @@
 Welcome to the Bank_Application wiki!
-[metrics](Bank_Application/MyResult.html)
+[metrics](https://github.com/PierreM75/Bank_Application/blob/master/MyResult.html)
